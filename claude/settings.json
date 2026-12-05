@@ -31,41 +31,6 @@
     "opus",
     "sonnet"
   ],
-  "hooks": {
-    "PreToolUse": [
-      {
-        "matcher": "",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "~/.claude/hooks/stash_command.sh"
-          }
-        ]
-      }
-    ],
-    "Notification": [
-      {
-        "matcher": "permission_prompt",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "~/.claude/hooks/notify.sh needs_input"
-          }
-        ]
-      }
-    ],
-    "Stop": [
-      {
-        "matcher": "",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "~/.claude/hooks/notify.sh done"
-          }
-        ]
-      }
-    ]
-  },
   "enabledPlugins": {
     "nelson@nelson-marketplace": true,
     "superpowers@claude-plugins-official": true,

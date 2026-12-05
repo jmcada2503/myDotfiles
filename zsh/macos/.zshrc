@@ -9,6 +9,10 @@ alias kwinit='kinit -f && mwinit -o'
 
 alias gla='git log --oneline --graph --all'
 alias gs='git status -s'
+unalias gp 2>/dev/null
+function gp {
+  git fetch -p && for branch in $(git branch -vv | grep ': gone]' | awk '{print $1}'); do git branch -D "$branch"; done
+}
 
 export FZF_DEFAULT_COMMAND='rg --files --hidden --follow --no-ignore-vcs'
 
@@ -105,3 +109,7 @@ eval "$(pyenv init - zsh)"
 
 # Golang
 export PATH="$PATH:$(go env GOPATH)/bin"
+
+# Nvim Mermaid (vellum.nvim)
+set -g allow-passthrough on
+set -as terminal-features ',xterm-256color:RGB'   # your outer $TERM; ssh drops COLORTERM

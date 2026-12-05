@@ -26,6 +26,12 @@ require("catppuccin").setup({
             background = true,
         },
     },
+    custom_highlights = function(colors)
+        return {
+            -- csvview.nvim leaves the header row unstyled by default
+            CsvViewHeaderLine = { sp = colors.overlay0, style = { "underline" } },
+        }
+    end,
 })
 
 -- setup must be called before loading

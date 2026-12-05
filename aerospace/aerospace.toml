@@ -254,3 +254,15 @@ automatically-unhide-macos-hidden-apps = true
 8 = 2  # Second monitor 
 9 = 3  # Third monitor (fallback to second, then first)
 0 = 3  # Third monitor
+
+# Inerted monitors
+# 1 = 2  # First monitor
+# 2 = 2  # First monitor
+# 3 = 1  # Second monitor (fallback to first if not available)
+# 4 = 1  # Second monitor
+# 5 = 1  # Second monitor
+# 6 = 1  # Second monitor
+# 7 = 1  # Second monitor
+# 8 = 1  # Second monitor 
+# 9 = 2  # Third monitor (fallback to second, then first)
+# 0 = 2  # Third monitor

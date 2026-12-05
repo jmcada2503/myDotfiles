@@ -76,9 +76,9 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 	  //,-----------------------------------------------------.                    ,-----------------------------------------------------.
 	       KC_TAB, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,                      MS_WHLL, MS_WHLD, MS_WHLU, MS_WHLR, XXXXXXX, KC_BSPC,
 	  //|--------+--------+--------+--------+--------+--------|                    |--------+--------+--------+--------+--------+---------
-	      KC_LCTL, XXXXXXX, XXXXXXX, XXXXXXX, MS_BTN2, MS_BTN1,                      MS_LEFT, MS_DOWN,   MS_UP, MS_RGHT, XXXXXXX, KC_RSFT,
+	      KC_LCTL, XXXXXXX, XXXXXXX, MS_BTN2, MS_BTN1, XXXXXXX,                      MS_LEFT, MS_DOWN,   MS_UP, MS_RGHT, XXXXXXX, KC_RSFT,
 	  //|--------+--------+--------+--------+--------+--------|                    |--------+--------+--------+--------+--------+---------
-	      KC_LSFT, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,                      XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,  KC_ESC,
+	      MS_ACL0, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,                      XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,  KC_ESC,
 	  //|--------+--------+--------+--------+--------+--------+--------|  |--------+--------+--------+--------+--------+--------+--------|
 										 	_______, _______, KC_TRNS,     KC_TRNS, _______, _______
 										  //`--------------------------'  `--------------------------'

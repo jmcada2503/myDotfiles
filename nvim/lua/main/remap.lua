@@ -28,5 +28,8 @@ vim.api.nvim_set_keymap("n", "<leader>mn", ":+tabmove<CR>", { noremap = true })
 -- Comment selected lines
 vim.keymap.set("v", "<Leader>c", "gc", { remap = true, desc = "Comment selected lines" })
 
+-- Toggle CSV table view
+vim.keymap.set("n", "<leader>cv", "<cmd>CsvViewToggle<CR>", { desc = "Toggle CSV view" })
+
 -- Clear search highlights
 vim.keymap.set("n", "<Leader><Esc>", ":noh<cr>", { desc = "Clear search highlights" })

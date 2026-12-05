@@ -22,6 +22,15 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 //#define USE_MATRIX_I2C
 
+// Mouse keys: constant speeds. Fast by default, slow while MS_ACL0 is held.
+// Speed = offset (pixels) every interval (ms).
+#define MK_3_SPEED
+#define MK_MOMENTARY_ACCEL
+#define MK_C_OFFSET_UNMOD 16
+#define MK_C_INTERVAL_UNMOD 16
+#define MK_C_OFFSET_0 6
+#define MK_C_INTERVAL_0 16
+
 //#define QUICK_TAP_TERM 0
 //#define TAPPING_TERM 100
 

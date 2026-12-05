@@ -8,9 +8,9 @@ Personal dotfiles (`~/.dotfiles`). No build system, tests, or linter. Configs ar
 
 ## Setup
 
-- `scripts/install_binaries/macos.sh` — one `brew install` of CLI deps (nvim, tmux, fzf, ripgrep, yazi, mise, ...).
-- `scripts/create_symlinks/macos.sh` — the source of truth for what gets linked where. Uses `ln -sfn` (idempotent). Currently links: nvim → `~/nvim`, zsh/macos/.zshrc, tmux conf, aerospace, Claude Code files (`settings.json`, `CLAUDE.md`, 3 hooks), and the Corne QMK keymap files.
-- A new config only becomes active after adding its `ln -sfn` line to that script (and running it). Not linked by the script: `kitty/`, `vim/`, `fastfetch/`, `claude/rules/`.
+- `scripts/install_binaries/macos.sh` — brew formulae + casks (kitty, aerospace, claude-code), alerter, tmux-resurrect clone, Vundle, headless `Lazy! sync`. `--with-keyboard` also runs the Corne script. Idempotent.
+- `scripts/create_symlinks/macos.sh` — the source of truth for what gets linked where. Idempotent; an existing real file/dir at a destination is moved to `<dest>.bak.<timestamp>`. Links zsh, tmux, kitty (whole dir → `~/.config/kitty`), fastfetch (`neofetch.jsonc` → `config.jsonc`), aerospace, `scripts/` → `~/.scripts` (aerospace.toml references it), nvim → `~/nvim`, vim (`.vimrc`, snippets), Claude Code (settings, CLAUDE.md, hooks, rules), and the Corne QMK keymap.
+- A new config only becomes active after adding a `link` line to that script (and running it). Recommended order: symlinks first, then install.
 - `corne_keyboard/install_dependencies.sh` — QMK toolchain setup for the keyboard (see `corne_keyboard/readme.md`; then `qmk compile` / `qmk flash`).
 
 ## Layout

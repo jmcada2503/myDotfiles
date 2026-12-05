@@ -105,10 +105,13 @@ export PYENV_ROOT="$HOME/.pyenv"
 [[ -d $PYENV_ROOT/bin ]] && export PATH="$PYENV_ROOT/bin:$PATH"
 eval "$(pyenv init - zsh)"
 
-. "/Users/jm_cada/.deno/env"
+[ -f "$HOME/.deno/env" ] && . "$HOME/.deno/env"
 
 # Golang
 export PATH="$PATH:$(go env GOPATH)/bin"
+
+# fastfetch (interactive shells only)
+[[ -o interactive ]] && command -v fastfetch >/dev/null && fastfetch
 
 # Nvim Mermaid (vellum.nvim)
 set -g allow-passthrough on
